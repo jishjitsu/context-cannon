@@ -156,6 +156,7 @@
 - [browser](https://react.dev/reference/react-dom/browser.md)
 - [createPortal](https://react.dev/reference/react-dom/createPortal.md)
 - [flushSync](https://react.dev/reference/react-dom/flushSync.md)
+- [requestFormReset](https://react.dev/reference/react-dom/requestFormReset.md)
 - [preconnect](https://react.dev/reference/react-dom/preconnect.md)
 - [prefetchDNS](https://react.dev/reference/react-dom/prefetchDNS.md)
 - [preinit](https://react.dev/reference/react-dom/preinit.md)
